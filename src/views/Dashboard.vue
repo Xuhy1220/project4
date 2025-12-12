@@ -34,7 +34,7 @@
         <CoreMetrics :metrics="coreMetrics" />
       </section>
 
-      <!-- 第二行：区域热力图 + 客流趋势 -->
+      <!-- 第二行：区域 热力图 + 客流趋势 -->
       <section class="dashboard-section">
         <div class="section-card">
           <RegionHeatmap
