@@ -1,0 +1,10 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(cat:*)",
+      "Bash(tree:*)",
+      "Bash(xargs:*)",
+      "Bash(yarn install)"
+    ]
+  }
+}
