@@ -11,7 +11,12 @@
       "Bash(cmd.exe /c \"cd /d D:/workSpace/Bytedance/project5 && npm run build\":*)",
       "Bash(npm run build)",
       "Bash(grep:*)",
-      "Bash(npm run dev)"
+      "Bash(npm run dev)",
+      "Bash(powershell -Command \"cd ''D:\\workSpace\\Bytedance\\project5''; npm run dev 2>&1\")",
+      "Bash(cmd.exe /c \"cd /d D:\\workSpace\\Bytedance\\project5 && npm run build 2>&1\")",
+      "Bash(cmd.exe:*)",
+      "Bash(powershell -Command \"cd ''D:\\workSpace\\Bytedance\\project5''; Get-Content ''src\\assets\\styles\\global.scss'' | Select-String -Pattern ''$[a-zA-Z0-9_-]+'' -AllMatches | ForEach-Object { $_Matches.Value } | Sort-Object -Unique\")",
+      "Bash(powershell -Command:*)"
     ]
   }
 }
