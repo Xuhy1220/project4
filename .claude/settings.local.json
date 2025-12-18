@@ -1,0 +1,22 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(cat:*)",
+      "Bash(tree:*)",
+      "Bash(xargs:*)",
+      "Bash(yarn install)",
+      "Bash(timeout 10 bash -c 'until [ -f start-error.log ]; do sleep 0.5; done; cat start-error.log')",
+      "Bash(cmd.exe /c \"npm run build 2>&1 | findstr /C:$primary-color /C:Error /C:Undefined | head -20\")",
+      "Bash(cmd.exe /c \"npm run build >build.log 2>&1 ; echo Build completed. Checking for errors...\")",
+      "Bash(cmd.exe /c \"cd /d D:/workSpace/Bytedance/project5 && npm run build\":*)",
+      "Bash(npm run build)",
+      "Bash(grep:*)",
+      "Bash(npm run dev)",
+      "Bash(powershell -Command \"cd ''D:\\workSpace\\Bytedance\\project5''; npm run dev 2>&1\")",
+      "Bash(cmd.exe /c \"cd /d D:\\workSpace\\Bytedance\\project5 && npm run build 2>&1\")",
+      "Bash(cmd.exe:*)",
+      "Bash(powershell -Command \"cd ''D:\\workSpace\\Bytedance\\project5''; Get-Content ''src\\assets\\styles\\global.scss'' | Select-String -Pattern ''$[a-zA-Z0-9_-]+'' -AllMatches | ForEach-Object { $_Matches.Value } | Sort-Object -Unique\")",
+      "Bash(powershell -Command:*)"
+    ]
+  }
+}

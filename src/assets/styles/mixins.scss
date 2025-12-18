@@ -51,6 +51,7 @@
 
 // 呼吸灯效果 mixin
 @mixin breathing-light($color: $primary-color, $duration: 2s) {
+  --breathing-color: #{$color};
   animation: breathing $duration infinite;
   box-shadow: 0 0 10px $color, 0 0 20px $color;
 }
@@ -82,11 +83,11 @@
 @keyframes breathing {
   0%, 100% {
     opacity: 0.8;
-    box-shadow: 0 0 10px $color, 0 0 20px $color;
+    box-shadow: 0 0 10px var(--breathing-color), 0 0 20px var(--breathing-color);
   }
   50% {
     opacity: 1;
-    box-shadow: 0 0 20px $color, 0 0 40px $color;
+    box-shadow: 0 0 20px var(--breathing-color), 0 0 40px var(--breathing-color);
   }
 }
 
